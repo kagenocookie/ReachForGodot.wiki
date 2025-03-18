@@ -1,4 +1,6 @@
-Import the scene file you wish to edit; best to start with whichever the root scene equivalent is for the game, e.g. `appdata/maincontents.scn.20` for DD2. The newly created packed scene will just be an empty placeholder file initially, open it and click on the root node and use the import options in the inspector panel to import the actual contents.
+Import the scene file you wish to edit; best to start with whichever the root scene equivalent is for the game and go from there to the level scenes, e.g. `appdata/maincontents.scn.20` for DD2. The newly created packed scene will just be an empty placeholder file initially, open it and click on the root node and use the import options in the inspector panel to import the actual contents.
+
+![godot_gYzgeHAUbq](https://github.com/user-attachments/assets/43eb41b8-a809-4bce-a5ff-e79f47bac774)
 
 ## Import options
 There are several import options to choose from so you don't need to wait for the whole game to convert:
