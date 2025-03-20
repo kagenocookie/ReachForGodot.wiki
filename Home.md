@@ -29,3 +29,6 @@ Welcome to the ReachForGodot wiki!
 
 Specific (RE2 RT):
 - `app.ropeway.EnemyContextController`: shows the `InitialKind` enemy as a preview mesh
+
+### Tooling additions
+- added a custom search window that can be accessed from context menu: "Find objects" or with the `ctrl+.` hotkey. Can be used to easily find specifically game objects, or to find them by uuid instead of name, possibly more search types in the future
