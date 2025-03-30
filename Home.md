@@ -5,8 +5,10 @@ Welcome to the ReachForGodot wiki!
 - tex: can be imported through RE Mesh editor; not useable directly in Godot yet due to lacking DDS support but the files otherwise convert fine
 - pfb files [info](https://github.com/kagenocookie/ReachForGodot/wiki/Prefabs)
 - scn files [info](https://github.com/kagenocookie/ReachForGodot/wiki/Scenes)
-- rcol files (not yet fully tested)  [info](https://github.com/kagenocookie/ReachForGodot/wiki/RCOL)
+- rcol files [info](https://github.com/kagenocookie/ReachForGodot/wiki/RCOL)
 - user files
+- packed file browser GUI, allowing you to extract specific files or folders
+- some misc resource files are also fully parsed (FOL, CFIL, ...)
 - other resource files are imported as placeholders so they can be drag-dropped into resource fields but have no actual logic or data to them
 
 ### Mapping of engine objects
@@ -26,9 +28,11 @@ Welcome to the ReachForGodot wiki!
     - meshes can be swapped around by changing the mesh field within the component's data
 - `via.render.CompositeMesh`: composite meshes are mapped into several MultiMeshInstance3D nodes
 - `via.physics.Colliders`: Basic shape colliders get converted to godot equivalents and can be moved around in 3D. Mesh colliders can only be swapped from the component data with no actual visualization or editing support yet.
+- `via.landscape.Foliage`: FOL files (foliage, trees) are parsed and converted to MultiMeshInstance3D nodes
 
 Specific (RE2 RT):
 - `app.ropeway.EnemyContextController`: shows the `InitialKind` enemy as a preview mesh
+- `app.ropeway.item.ItemPositions`: shows an item/weapon/bullet mesh preview
 
 ### Tooling additions
 - added a custom search window that can be accessed from context menu: "Find objects" or with the `ctrl+.` hotkey. Can be used to easily find specifically game objects, or to find them by uuid instead of name, possibly more search types in the future
