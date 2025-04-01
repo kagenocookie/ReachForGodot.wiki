@@ -7,6 +7,7 @@ Welcome to the ReachForGodot wiki!
 - scn files [info](https://github.com/kagenocookie/ReachForGodot/wiki/Scenes)
 - rcol files [info](https://github.com/kagenocookie/ReachForGodot/wiki/RCOL)
 - user files
+- uvar files
 - packed file browser GUI, allowing you to extract specific files or folders
 - some misc resource files are also fully parsed (FOL, CFIL, ...)
 - other resource files are imported as placeholders so they can be drag-dropped into resource fields but have no actual logic or data to them
