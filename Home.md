@@ -8,9 +8,11 @@ Welcome to the ReachForGodot wiki!
 - rcol files [info](https://github.com/kagenocookie/ReachForGodot/wiki/RCOL)
 - user files
 - uvar files
+- mdf2 files
 - packed file browser GUI, allowing you to extract specific files or folders
 - some misc resource files are also fully parsed (FOL, CFIL, ...)
 - other resource files are imported as placeholders so they can be drag-dropped into resource fields but have no actual logic or data to them
+- GameObject and component templates for easy data reuse
 
 ### Mapping of engine objects
 - `via.Folder` (scn file) => Node (`SceneFolder` or `SceneFolderProxy`)
@@ -36,4 +38,10 @@ Specific (RE2 RT):
 - `app.ropeway.item.ItemPositions`: shows an item/weapon/bullet mesh preview
 
 ### Tooling additions
-- added a custom search window that can be accessed from context menu: "Find objects" or with the `ctrl+.` hotkey. Can be used to easily find specifically game objects, or to find them by uuid instead of name, possibly more search types in the future
+#### Custom search window
+The search window can be accessed from the context menu: "Find objects" or with the `ctrl+.` hotkey. This can be used to easily find specific game objects, or to find them by some other parameter like their guid or a component type instead of the name. Could easily be extended with more options in the future.
+
+#### Object templates
+The context menu of any SceneFolder or GameObject contains a new entry for Object templates if the selected game has any defined. These serve as a way to easily reuse or create common objects with preset data instead of having to copy from somewhere else or manually setup everything.
+
+Templates are stored as plain Godot .tscn files in `addons/ReachForGodot/{game}/templates/` and can be added to at any time from an existing object by using the "Save Branch As Scene" context menu option, and saving it in the right templates folder.
