@@ -10,9 +10,9 @@ Welcome to the ReachForGodot wiki!
 - uvar files
 - mdf2 files
 - packed file browser GUI, allowing you to extract specific files or folders
-- some misc resource files are also fully parsed (FOL, CFIL, ...)
-- other resource files are imported as placeholders so they can be drag-dropped into resource fields but have no actual logic or data to them
 - GameObject and component templates for easy data reuse
+- some misc resource files are also fully parsed (FOL, CFIL, ...) - see the [AssetConverter](https://github.com/kagenocookie/ReachForGodot/blob/master/addons/ReachForGodot/RszInterop/AssetConverter.cs) for a full list
+- other resource files are imported as placeholders so they can be drag-dropped into resource fields but have no actual logic or data to them
 
 ### Mapping of engine objects
 - `via.Folder` (scn file) => Node (`SceneFolder` or `SceneFolderProxy`)
