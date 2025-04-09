@@ -1,0 +1,17 @@
+The addon needs some data for features to work correctly, most of them are available from already public data like the RSZ dumps, but this tool needs the data to be as correct as possible for a good experience.
+
+Steps:
+- Generate the il2cpp dump json from REF
+- Add an enum entry in `addons\ReachForGodot\Enums.cs` if the game is not registered yet
+- Configure all the game specific editor path settings - chunk path, il2cppdump, rsz json, file list, pak list
+- Setup the full repository build of this project
+- If the game is completely new or got a major update, menu: Tools > Reach for Godot Dev -> Extract file formats
+- It's recommended to do this with the console-enabled Godot exe or launched through a debugger (vscode) so you can see the current progress
+- Import any file so the game's AssetConfig is created at the project root
+- Select the AssetConfig in the editor and press the "Build all RSZ data" button
+- Watch for any `"Found duplicate rsz instance reference"` error messages - these should be fixed, otherwise the data will be wrong
+    - Cross-reference any suggested changes with the il2cpp data / Object explorer - (personal suggestion: C# output of [REFDumpFormatter](https://github.com/kagenocookie/REFDumpFormatter))
+    - Make sure it's the right field, sometimes it could be reporting on the wrong one
+    - Most of the time, the suggested RSZ patch edit is correct - just add it manually to the rsz_patches.json file
+- After all duplicates are manually resolved, execute the RSZ Build button again just in case
+- Commit and PR the generated game_config data
