@@ -44,4 +44,4 @@ The search window can be accessed from the context menu: "Find objects" or with 
 #### Object templates
 The context menu of any SceneFolder or GameObject contains a new entry for Object templates if the selected game has any defined. These serve as a way to easily reuse or create common objects with preset data instead of having to copy from somewhere else or manually setup everything.
 
-Templates are stored as plain Godot .tscn files in `addons/ReachForGodot/{game}/templates/` and can be added to at any time from an existing object by using the "Save Branch As Scene" context menu option, and saving it in the right templates folder.
+Templates are stored as plain Godot .tscn files in `addons/ReachForGodot/{game}/templates/` and `userdata/{game}/templates` and can be added to at any time from an existing object by using the "Templates > Create new ..." or  "Save Branch As Scene" context menu option. The "Templates > Create" button will store all resources separately so it can seamlessly resolve unimported game resources for sharing on other machines.
