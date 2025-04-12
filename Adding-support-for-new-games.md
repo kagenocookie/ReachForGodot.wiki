@@ -14,5 +14,6 @@ Steps:
     - Cross-reference any suggested changes with the il2cpp data / Object explorer - (personal suggestion: C# output of [REFDumpFormatter](https://github.com/kagenocookie/REFDumpFormatter))
     - Make sure it's the right field, sometimes it could be reporting on the wrong one
     - Most of the time, the suggested RSZ patch edit is correct - just add it manually to the rsz_patches.json file
-- After all duplicates are manually resolved, execute the RSZ Build button again just in case
+    - There are some very rare cases where duplicate references do look correct, in which case it might be okay to leave as is
+- After all duplicates are manually resolved, reopen the editor and execute the RSZ Build button again just in case
 - Commit and PR the generated game_config data
