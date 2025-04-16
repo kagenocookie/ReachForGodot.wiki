@@ -1,4 +1,4 @@
-There are current 2 main asset usage flows that can both be used interchangeably: you can either use Godot to import and edit singular external files, or import the RE Engine files directly into the project file system. Both approaches are further described below.
+There are currently 2 main asset usage flows that can both be used interchangeably: you can either use Godot to import and edit singular external files, or import the RE Engine files directly into the project file system. Both approaches are further described below.
 
 In either case, each RE Engine file has an Asset property that tells the addon where the file belongs to. This can either be a relative path identical to the one you'd see within the game files, meaning no file versions or other suffixes, or a `res://` prefixed path that points to a specific file within the Godot project. This Asset property is used for all import and export features to determine the expected file path.
 
