@@ -1,5 +1,7 @@
 Welcome to the ReachForGodot wiki!
 
+Check out [Asset management](https://github.com/kagenocookie/ReachForGodot/wiki/Asset-management) for a brief rundown of how to get started.
+
 ## Current features
 - mesh: automatic import through RE Mesh editor into .glb files (MPLY / composite meshes: currently unsupported); default untextured but can be enabled through editor settings if you're on Blender 4.2+ and don't mind it taking more time & storage space
 - tex: can be imported through RE Mesh editor; not useable directly in Godot yet due to lacking DDS support but the files otherwise convert fine
