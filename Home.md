@@ -3,7 +3,7 @@ Welcome to the ReachForGodot wiki!
 Check out [Asset management](https://github.com/kagenocookie/ReachForGodot/wiki/Asset-management) for a brief rundown of how to get started.
 
 ## Current features
-- mesh: automatic import through RE Mesh editor into .glb files (MPLY / composite meshes: currently unsupported); default untextured but can be enabled through editor settings if you're on Blender 4.2+ and don't mind it taking more time & storage space
+- mesh: automatic import through RE Mesh editor into .glb files (MPLY / composite meshes: currently unsupported); mesh texture import can be toggled through editor settings to speed up the process or save on storage space
 - tex: can be imported through RE Mesh editor; not useable directly in Godot yet due to lacking DDS support but the files otherwise convert fine
 - pfb files [info](https://github.com/kagenocookie/ReachForGodot/wiki/Prefabs)
 - scn files [info](https://github.com/kagenocookie/ReachForGodot/wiki/Scenes)
@@ -46,4 +46,4 @@ The search window can be accessed from the context menu: "Find objects" or with 
 #### Object templates
 The context menu of any SceneFolder or GameObject contains a new entry for Object templates if the selected game has any defined. These serve as a way to easily reuse or create common objects with preset data instead of having to copy from somewhere else or manually setup everything.
 
-Templates are stored as plain Godot .tscn files in `addons/ReachForGodot/{game}/templates/` and `userdata/{game}/templates` and can be added to at any time from an existing object by using the "Templates > Create new ..." or  "Save Branch As Scene" context menu option. The "Templates > Create" button will store all resources separately so it can seamlessly resolve unimported game resources for sharing on other machines.
+Templates are stored as plain Godot .tscn files in `addons/ReachForGodot/{game}/templates/` and `userdata/{game}/templates` and can be added to at any time from an existing object by using the "Templates > Create new ..." context menu options for GameObjects or components. The "Templates > Create" button will store all resources separately so it can seamlessly resolve unimported game resources for sharing on other machines.
