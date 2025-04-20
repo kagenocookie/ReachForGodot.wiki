@@ -1,6 +1,31 @@
 Welcome to the ReachForGodot wiki!
 
 Check out [Asset management](https://github.com/kagenocookie/ReachForGodot/wiki/Asset-management) for a brief rundown of how to get started.
+## Setup
+<details>
+<summary>Setup video</summary>
+
+(note: if you don't have all the assets unpacked, you can use "Open packed file browser" from the menu at 0:55 instead.)
+
+https://github.com/user-attachments/assets/4ac201b6-41ae-46c4-9772-13dbcc10242a
+</details>
+
+- Create a fresh godot project anywhere
+- Clone or download the `addons/ReachForGodot` folder into it (the file should stay in the same relative folder; the other files in this project are not needed)
+- Next, you need to Build the project with the hammer icon in the top right; if it's not available, go under menu: Project > Tools > C# > Create C# solution
+    - you may need to modify the default .csproj file for it to compile, adding the following inside a `<PropertyGroup>` entry (or copying the [csproj file contents from here](https://github.com/kagenocookie/ReachForGodot/tree/master/.gdignore/docs/example.csproj)):
+        ```xml
+        <Nullable>enable</Nullable>
+	    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        ```
+- Enable the ReachForGodot plugin in Project Settings > Plugins
+- Restart the editor (menu: Project > Reload Current Project)
+- Configure the blender path in Godot's Editor Settings (filesystem/import/blender/blender_path)
+- Configure any relevant Editor Settings > `Reach for Godot/General` and `Reach for Godot/Paths/{game name}`
+    - **Game chunk path** and **Rsz Json file** are required for most functionality
+    - **File list** and **il2cpp Dump file** are needed for new games that don't have cached data in the repository yet or when there's game updates
+    - **File list**, **File Unpacker Executable** and **Pak list** and are needed if you don't have all the assets already extracted and would like them to get auto extracted as needed.
+    - Detailed information regarding every available setting is available [here](https://github.com/kagenocookie/ReachForGodot/wiki/Addon-editor-settings)
 
 ## Current features
 - mesh: automatic import through RE Mesh editor into .glb files (MPLY / composite meshes: currently unsupported); mesh texture import can be toggled through editor settings to speed up the process or save on storage space
