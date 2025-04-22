@@ -69,6 +69,6 @@ Specific (RE2 RT):
 The search window can be accessed from the context menu: "Find objects" or with the `ctrl+.` hotkey. This can be used to easily find specific game objects, or to find them by some other parameter like their guid or a component type instead of the name. Could easily be extended with more options in the future.
 
 #### Object templates
-The context menu of any SceneFolder or GameObject contains a new entry for Object templates if the selected game has any defined. These serve as a way to easily reuse or create common objects with preset data instead of having to copy from somewhere else or manually setup everything.
+The context menu of any SceneFolder or GameObject contains a new entry for Object templates if the selected game has any defined. These serve as a way to easily reuse or create common objects with preset data instead of having to copy from somewhere else or manually setup everything. GameObjects also have a dropdown for component template selection that will create or replace the existing component by whichever component is stored in the template.
 
 Templates are stored as plain Godot .tscn files in `addons/ReachForGodot/{game}/templates/` and `userdata/{game}/templates` and can be added to at any time from an existing object by using the "Templates > Create new ..." context menu options for GameObjects or components. The "Templates > Create" button will store all resources separately so it can seamlessly resolve unimported game resources for sharing on other machines.
