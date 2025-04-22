@@ -11,6 +11,7 @@ There are several import options to choose from so you don't need to wait for th
     - Force reimport: will import and replace all existing data, any meshes and other assets will also be reimported instead of reused
 
 ## Tooling additions
+- [Object template system](https://github.com/kagenocookie/ReachForGodot/wiki#object-templates)
 - Node context menu additions:
     - "Reposition camera to center" will reposition to camera to the center of the folder's detected bounds
     - "Toggle proxy subfolders" will toggle the visibility state of all subfolder proxy nodes
