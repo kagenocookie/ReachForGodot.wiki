@@ -11,6 +11,7 @@ Steps:
 - Select the AssetConfig at the project root in the editor and press the "Build all RSZ data" button
     - This will attempt to read all RSZ related files (scn, pfb, rcol) and figure out the types to the best of its ability, can take a while
 - Watch for any `"Found duplicate rsz instance reference"` error messages - these should be fixed, otherwise displayed and exported data will be wrong
+    - Usually just letting it fully run and restarting the editor will fix most of them
     - Cross-reference any suggested changes with the il2cpp data / Object explorer / ingame instance values - (personal suggestion: C# output of [REFDumpFormatter](https://github.com/kagenocookie/REFDumpFormatter), RSZ fields tend to be in the same order as the get + set properties)
     - Make sure it's the right field that's detected as duplicated, sometimes it could be reporting on the wrong one
     - There are some very rare cases where duplicate references are actually correct (mostly in older games), in which case they should be added to the [whitelist](https://github.com/kagenocookie/ReachForGodot/blob/master/addons/ReachForGodot/Utils/ReaGETools.cs#L203)
