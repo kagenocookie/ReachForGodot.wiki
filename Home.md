@@ -13,10 +13,16 @@ https://github.com/user-attachments/assets/4ac201b6-41ae-46c4-9772-13dbcc10242a
 - Create a fresh godot project anywhere
 - Clone or download the `addons/ReachForGodot` folder into it (the file should stay in the same relative folder; the other files in this project are not needed)
 - Next, you need to Build the project with the hammer icon in the top right; if it's not available, go under menu: Project > Tools > C# > Create C# solution
-    - you may need to modify the default .csproj file for it to compile, adding the following inside a `<PropertyGroup>` entry (or copying the [csproj file contents from here](https://github.com/kagenocookie/ReachForGodot/tree/master/.gdignore/docs/example.csproj)):
+    - you may need to modify the default .csproj file for it to compile, adding the following entries (or copying the [csproj file contents from here](https://github.com/kagenocookie/ReachForGodot/tree/master/.gdignore/docs/example.csproj)):
         ```xml
-        <Nullable>enable</Nullable>
-	    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <PropertyGroup>
+            <Nullable>enable</Nullable>
+            <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        </PropertyGroup>
+
+        <ItemGroup>
+            <Reference Include="RszTool" HintPath="$(ProjectDir)/addons/ReachForGodot/Plugins/RszTool.dll"></Reference>
+        </ItemGroup>
         ```
 - Enable the ReachForGodot plugin in Project Settings > Plugins
 - Restart the editor (menu: Project > Reload Current Project)
