@@ -1,4 +1,4 @@
-RCOL - Request set colliders. These are mainly used for dynamic colliders, like attack hitboxes and the occasional props.
+RCOL - Request set colliders. These are mainly used for dynamic colliders, like attack hitboxes, character hurtboxes and the occasional props.
 
 RCOL support has currently been tested with DD2, RE2, DMC5 and RE4 files (file formats 10, 20, 25, 27) and should work fine, all files read/write back correctly.
 
