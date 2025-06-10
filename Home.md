@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/4ac201b6-41ae-46c4-9772-13dbcc10242a
 
 ## Current features
 - mesh: automatic import through RE Mesh editor into .glb files (MPLY / composite meshes: currently unsupported); mesh texture import can be toggled through editor settings to speed up the process or save on storage space
-- tex: can be imported through RE Mesh editor; not useable directly in Godot yet due to lacking DDS support but the files otherwise convert fine
+- tex: imported through RE Mesh editor
 - pfb files [info](https://github.com/kagenocookie/ReachForGodot/wiki/Prefabs)
 - scn files [info](https://github.com/kagenocookie/ReachForGodot/wiki/Scenes)
 - rcol files [info](https://github.com/kagenocookie/ReachForGodot/wiki/RCOL)
