@@ -10,6 +10,8 @@ Clips are how RE ENGINE refers to any sort of animation / animation clip. In the
 ![clip](https://github.com/user-attachments/assets/b5a8a08f-0211-48c6-bdb6-eaa15cdab5fe)
 
 ## Expressions
-Similarly to clips, the engine also supports expressions to set values based on a formula using a simple expression syntax. Each field supported by the expression object also has an assignment type setting that determines the value assignment behavior.
+Similarly to clips, the engine also supports expressions to set values based on a formula using a simple expression syntax. Each field supported by the expression object also has an assignment type setting that determines the value assignment behavior. 
+
+Internally, expression variables are referred to using the hashes of their names. Some are also external, defined somewhere outside of the efx files, and therefore do not contain a name in the file directly. Some of them have been resolved through other EFX files or brute force methods, but some are still unknown and displayed with a `ext:<hash>` syntax.
 
 ![expression](https://github.com/user-attachments/assets/7c46c0a0-4191-4503-93e7-3eda24f4845d)
