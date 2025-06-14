@@ -31,7 +31,7 @@ The original resource will be imported as a special type of read-only resource, 
 
 The expected overall workflow here is:
 - Copy files into the project
-- Wait for the import process to finish, this is usually pretty fast aside from scn and pfb files that may have their own extra dependencies
-- Modify the editable file counterparts through Godot for whatever changes you wish to make
-- Export the editable files - export to "Current project" will overwrite the copied source file, or you can export directly to an external folder
-- Export the read-only files - this will copy the current file outside of the project, meaning into the game's natives folder or whichever custom export folders you've defined for the selected game in settings
+- Wait for the import process to finish, this is usually pretty fast aside from .scn and .pfb files that may have their own extra dependencies
+- Modify the editable .tres file counterparts through Godot for whatever changes you wish to make
+- Export the editable .tres files - export to "Current project" will overwrite the copied source file, or you can export directly to an external folder
+- Export the read-only files - this will copy the current file outside of the project, meaning into the game's natives folder or whichever custom export folders you've defined for the selected game in settings. This read-only file will not update unless exported to from the editable file counterpart.
