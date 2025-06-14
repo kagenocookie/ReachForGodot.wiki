@@ -1,14 +1,21 @@
-Import the scene file you wish to edit; best to start with whichever the root scene equivalent is for the game and go from there to the level scenes, e.g. `appdata/maincontents.scn.20` for DD2. The newly created packed scene will just be an empty placeholder file initially, open it and click on the root node and use the import options in the inspector panel to import the actual contents.
+Scenes (.scn files) are used to store all the game levels and in some cases item/data/characters as well by RE Engine titles, and are therefore the most important file for map editing.
+
+Import the `.scn` file you wish to edit by any method described in [Asset management](https://github.com/kagenocookie/ReachForGodot/wiki/Asset-management). If you know the specific area/scenario file you wish to edit, that's the best starting point. `.scn` files get imported as Godot `.tscn` files that you can then open in the editor and navigate to any nested scene files from there. Find the .tscn file from the Godot file system and double click to open it. 
+
+Newly created scenes will not always be fully loaded in because some data doesn't immediately get populated. In these cases, selecting the root folder node and pressing Import should finish setting up anything that's still missing.
 
 ![godot_gYzgeHAUbq](https://github.com/user-attachments/assets/43eb41b8-a809-4bce-a5ff-e79f47bac774)
 
 ## Import options
 There are several import options to choose from so you don't need to wait for the whole game to convert:
-- Placeholders: will generate the absolute minimal structure with only gameobjects owned by the scene, with no components, and only placeholders for any subfolders.
-- Import just his scene: will fully generate everything inside this scene and only make placefolders for subfolders. This is recommended for anything that contains a lot of subfolders like the main / root scenes
-- Import missing objects: will import everything within this scn file as well as all subfolders that don't exist yet, but anything that's already in the tree will be left untouched; _Bear in mind that this will take a while if done on the root scene and the editor will probably not like it as godot isn't quite optimized for open world data streaming and huge node trees - prefer to use the previous two options for individual scn files linking to a lot of content_
-- Discard and reimport: The tree will be reset and everything reimported, but meshes and other assets will be kept and reused
-    - Force reimport: will import and replace all existing data, any meshes and other assets will also be reimported instead of reused
+- **Discard and reimport**: (the default option) The full tree will be recreated from the source .scn file, but meshes and other assets will be kept and reused
+    - The "this scene" option will only do this for the current scene, while creating placeholders or reusing any linked .scn files
+    - The "nested scenes" option will also do the same for any linked .scn files, otherwise those will be reused when possible.
+- **Import missing objects**: Will try and keep any existing tree changes unchanged, while adding anything from the imported .scn file that's still missing. GameObject and component data will be overwritten from the imported file when a match is found.
+    - The "this scene" option will only do this for the current scene, while creating placeholders or reusing any linked .scn files
+    - The "nested scenes" option will also do the same for any linked .scn files, otherwise those will be reused when possible
+- **Placeholders**: will generate the absolute minimal structure with only gameobjects owned by the scene, with no components, and only placeholders for any subfolders. Not all data is included here and exported files will not be fully complete.
+- **Force reimport**: same as "Discard and reimport", except that any meshes and other assets will also be reimported instead of being reused
 
 ## Tooling additions
 - [Object template system](https://github.com/kagenocookie/ReachForGodot/wiki#object-templates)
