@@ -2,7 +2,7 @@ Scenes (.scn files) are used to store all the game levels and in some cases item
 
 Import the `.scn` file you wish to edit by any method described in [Asset management](https://github.com/kagenocookie/ReachForGodot/wiki/Asset-management). If you know the specific area/scenario file you wish to edit, that's the best starting point. `.scn` files get imported as Godot `.tscn` files that you can then open in the editor and navigate to any nested scene files from there. Find the .tscn file from the Godot file system and double click to open it. 
 
-Newly created scenes will not always be fully loaded in because some data doesn't immediately get populated. In these cases, selecting the root folder node and pressing Import should finish setting up anything that's still missing.
+Newly created scenes will not always be fully loaded in because some data doesn't immediately get populated. In these cases, selecting the root folder node and pressing Import should finish setting up anything that's still missing. Nested scenes are also imported only on demand, either by using the "nested scene" import options, or by importing the specific individual scenes.
 
 ![godot_gYzgeHAUbq](https://github.com/user-attachments/assets/43eb41b8-a809-4bce-a5ff-e79f47bac774)
 
