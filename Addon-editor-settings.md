@@ -33,9 +33,13 @@ Keep in mind that on the fly extraction will make the import process somewhat sl
 
 The path to the game's file list, can usually be taken from [here](https://github.com/Ekey/REE.PAK.Tool/tree/main/Projects)
 
+**Game path** *(Not required)*
+
+If set, will automatically detect basegame PAK files and include them in the extraction PAK list. These files are extracted before the manual PAK list files.
+
 **Pak Priority list** *(Required in order to be able to extract game files on demand)*
 
-List of PAK files to extract assets from. The list should be defined in chronological order, e.g. re_chunk_000.pak, re_chunk_000.pak.patch_001.pak, re_chunk_000.pak.patch_002.pak, ...
+List of additional PAK files to extract assets from. The list should be defined in chronological order, e.g. re_chunk_000.pak, re_chunk_000.pak.patch_001.pak, re_chunk_000.pak.patch_002.pak, ... Duplicate entries are ignored, only the first occurrence is used.
 
 **Additional paths**
 
