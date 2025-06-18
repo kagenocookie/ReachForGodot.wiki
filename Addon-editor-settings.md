@@ -17,7 +17,7 @@ Should point to a separate natives folder where you would like files to get extr
 
 **Rsz Json File** *(Required for most functionality)*
 
-Should point to an up to date RSZ dump json file for the game, can usually be found in [RE_RSZ](https://github.com/alphazolam/RE_RSZ)
+Should point to an up to date RSZ dump json file for the game, can usually be found in [RE_RSZ](https://github.com/alphazolam/RE_RSZ). For RE4 it is recommended to use the [REasy template](https://github.com/seifhassine/REasy/tree/master/resources/data/dumps) as everything is named there. When using REasy templates, make sure the path to the file contains "reasy" somewhere, as they need a bit of manual fixing for our usage.
 
 **Il2cpp Dump File** *(Required if there's no il2cpp cache file in the repository or it's outdated)*
 
