@@ -30,7 +30,7 @@ https://github.com/user-attachments/assets/4ac201b6-41ae-46c4-9772-13dbcc10242a
 - Configure any relevant Editor Settings > `Reach for Godot/General` and `Reach for Godot/Paths/{game name}`
     - **Game chunk path** and **Rsz Json file** are required for most functionality
     - **File list** and **il2cpp Dump file** are needed for new games that don't have cached data in the repository yet or when there's game updates
-    - **File list**, **File Unpacker Executable** and **Pak list** and are needed if you don't have all the assets already extracted and would like them to get auto extracted as needed.
+    - **File list** is needed if you don't have all the assets already extracted and would like them to get auto extracted as needed.
     - Detailed information regarding every available setting is available [here](https://github.com/kagenocookie/ReachForGodot/wiki/Addon-editor-settings)
 
 ## Current features
